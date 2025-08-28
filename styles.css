@@ -1,0 +1,358 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fce4ec;
+}
+
+.header {
+    background-color: #880e4f;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    font-style: italic;
+    font-size: 1.5rem;
+    color: #090901;
+    text-transform: inherit;
+    letter-spacing: 0.5px;
+    animation: logoAnimation 2s ease-in-out;
+}
+
+.header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.header nav ul li a:hover {
+    color: #3cef05;
+}
+
+.hero-section {
+    height: 70vh;
+    background: url('img/img.jpg') center center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.hero-content {
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    color: black;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: rgb(39, 3, 29);
+    margin: 2rem 4rem;
+    padding: 1.5rem;
+   
+}
+
+.shop-now-btn {
+    font-size: 1rem;
+    text-transform: capitalize;
+    padding: 0.8rem 2rem;
+    background-color: #ee1496;
+    color: #343232;
+    border: 0.3rem black solid;
+    box-shadow: 2rem black;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.shop-now-btn:hover {
+    background-color: #c50a49;
+}
+
+.products-section {
+    text-align: center;
+    padding: 2rem;
+    background-color: #fff;
+    animation: slideIn 1.5s ease;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #343232;
+}
+
+.cosmetics-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 1rem;
+}
+.box {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    padding-bottom: 1.5rem;
+}
+
+
+
+.box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.box img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+    transition: transform 0.3s ease;
+}
+
+.box:hover img {
+    transform: scale(1.1); /* Image zoom on hover */
+}
+
+.box h3 {
+    font-size: 1.5rem;
+    color: #333;
+    margin: 1rem 0 0.5rem;
+}
+
+.box .content {
+    text-align: center;
+    padding: 0.5rem;
+}
+
+.box .content span {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: #880e4f;
+    font-weight: bold;
+}
+
+.box a {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: #ff80ab;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.box a:hover {
+    background-color: #ff4081;
+}
+
+
+
+.box {
+    animation: fadeInUp 0.6s ease-in-out;
+}
+
+
+
+.footer {
+    background-color: #880e4f;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@keyframes slideIn {
+    0% { transform: translateY(100px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes logoAnimation {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+        letter-spacing: 20px;
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+        letter-spacing: 3px;
+    }
+}/* Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cosmetics-container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+/* General styling */
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+.contact-section {
+    padding: 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #880e4f;
+}
+
+/* Contact form container */
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Form group styling */
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: #ff4081;
+}
+
+/* Submit button styling */
+.submit-btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: #ff80ab;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #ff4081;
+}
+/* General styling */
+.business-details-section {
+    padding: 2rem;
+    background-color: #fff;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #880e4f;
+}
+
+/* Business info container */
+.business-info-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 1rem;
+}
+
+.business-info {
+    background-color: #f7f7f7;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    text-align: left;
+}
+
+/* Styling the headings and links */
+.business-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.business-info p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #555;
+}
+
+.business-info a {
+    color: #ff4081;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.business-info a:hover {
+    color: #ff80ab;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .business-info-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
